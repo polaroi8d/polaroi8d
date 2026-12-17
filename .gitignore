@@ -1,0 +1,7 @@
+# macOS
+.DS_Store
+
+# Secrets: never commit env files to this public repo
+.env
+.env.*
+!.env.example
